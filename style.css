@@ -1,0 +1,24 @@
+/*
+Theme Name: Somali Skill Development Institution
+Theme URI: https://ssdi.so
+Author: SSDI / TalentAcademy
+Author URI: https://ssdi.so
+Description: Premium custom WordPress theme for Somali Skill Development Institution (SSDI) — an education and professional training institution offering Digital, Business, and Health Skills programs. Built mobile-first, Elementor-compatible, with custom templates for Programs, Courses, Instructors, and Success Stories.
+Version: 1.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+Tested up to: 6.6
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: ssdi
+Tags: education, e-learning, training, custom-colors, custom-menu, custom-logo, featured-images, full-width-template, responsive-layout, threaded-comments, translation-ready
+*/
+
+/* ============================================================
+   This file intentionally stays minimal — WordPress requires
+   a style.css header for the theme to register.
+   All real design-system CSS lives in /assets/css/ and is
+   enqueued via functions.php so it can be cached, versioned,
+   and split sensibly. Do not add design rules below this line;
+   edit the files in /assets/css/ instead.
+   ============================================================ */
